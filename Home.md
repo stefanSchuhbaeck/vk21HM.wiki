@@ -1,7 +1,7 @@
 # vk21HM wiki
 
 
-## Übungen
+## Übungen zu Befehlen 
 
 - [Übung 1](uebung_1.md)
 - [Übung 2](uebung_2.md)
