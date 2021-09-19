@@ -1,4 +1,4 @@
-Folgende Übung soll dir dabei helfen dich mit den wichtigsten Befehlen vertraut zu machen mit denen du dich z.b. zwischen verschiedenen Verzeichnissen bewegen kannst oder auch Dateien und Ordner erstellen, verschieben/kopieren und löschen kannst.
+Folgende Übung soll dir dabei helfen dich mit den wichtigsten Befehlen vertraut zu machen mit denen du dich z.b. zwischen verschiedenen Verzeichnissen bewegen kannst oder auch Dateien und Ordner erstellen, verschieben und löschen kannst.
 
 ### Struktur
 Im dem per `Git` kopierten Verzeichnis `vk21HM` befindet sich für jede Übungsaufgabe ein eigenes Unterverzeichnis. Für die erste Übung befinden sich alle relevanten Dateien und Ordner in dem Verzeichnis `aufgabe1`. Das Verzeichnis hat folgende Struktur:
