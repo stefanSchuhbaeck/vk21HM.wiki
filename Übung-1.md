@@ -1,7 +1,7 @@
 # Übung 1
 Folgende Übung soll dir dabei helfen dich mit den wichtigsten Befehlen vertraut zu machen mit denen du dich z.b. zwischen verschiedenen Verzeichnissen bewegen kannst oder auch Dateien und Ordner erstellen, verschieben/kopieren und löschen kannst.
 
-## Struktur
+### Struktur
 Im dem per `Git` kopierten Verzeichnis `vk21HM` befindet sich für jede Übungsaufgabe ein eigenes Unterverzeichnis. Für die erste Übung befinden sich alle relevanten Dateien und Ordner in dem Verzeichnis `aufgabe1`. Das Verzeichnis hat folgende Struktur:
 
 ```
@@ -12,7 +12,7 @@ vk21HM/aufgabe1
 └── ordner4
 ```
 
-## Aufgaben
+### Aufgaben
 - [ ] Mach dich mit den folgenden Befehlen vertraut. Nutze dafür den dir bereits bekannten Befehl `man` um die Man-Pages jedes einzelnen Befehls aufzurufen (z.b. `man ls`). Dabei reicht es sich vorerst nur die Beschreibungen der einzelnen Befehle einmal durchzulesen, um zu wissen wie und für was diese verwendet werden.
     - `pwd`
     - `ls`
