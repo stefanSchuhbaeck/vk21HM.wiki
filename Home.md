@@ -1,7 +1,6 @@
-# vk21HM wiki
-
-
 ## Übungen zu Befehlen 
+
+Hier findest du die Übungsaufgaben zu den vorgestellten Befehlen
 
 - [Übung 1](Übung-1)
 - [Übung 2](Übung-2)
