@@ -17,7 +17,7 @@ Mach dich mit den folgenden Befehlen vertraut. Nutze dafür den dir bereits beka
 - [ ] `ls`
 - [ ] `cd` - Hinweis: Dieser Befehl ist ein shell-builtin und hat deswegen keine Man-Page. Probiere ihn deshalb am Besten einfach mal aus.
 - [ ] `cat`
-- [ ]`touch`
+- [ ] `touch`
 - [ ] `rm`
 - [ ] `nano`
 - [ ] `mv`
