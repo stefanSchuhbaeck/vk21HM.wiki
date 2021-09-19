@@ -1,6 +1,7 @@
+# Übung 1
 Folgende Übung soll dir dabei helfen dich mit den wichtigsten Befehlen vertraut zu machen mit denen du dich z.b. zwischen verschiedenen Verzeichnissen bewegen kannst oder auch Dateien und Ordner erstellen, verschieben/kopieren und löschen kannst.
 
-### Struktur
+## Struktur
 Im dem per `Git` kopierten Verzeichnis `vk21HM` befindet sich für jede Übungsaufgabe ein eigenes Unterverzeichnis. Für die erste Übung befinden sich alle relevanten Dateien und Ordner in dem Verzeichnis `aufgabe1`. Das Verzeichnis hat folgende Struktur:
 
 ```
@@ -11,8 +12,9 @@ vk21HM/aufgabe1
 └── ordner4
 ```
 
-### Aufgaben
+## Aufgaben
 - [ ] Mach dich mit den folgenden Befehlen vertraut. Nutze dafür den dir bereits bekannten Befehl `man` um die Man-Pages jedes einzelnen Befehls aufzurufen (z.b. `man ls`). Dabei reicht es sich vorerst nur die Beschreibungen der einzelnen Befehle einmal durchzulesen, um zu wissen wie und für was diese verwendet werden.
+    - `pwd`
     - `ls`
     - `cd` - Hinweis: Dieser Befehl ist ein shell-builtin und hat deswegen keine Man-Page. Probiere ihn deshalb am Besten einfach mal aus.
     - `cat`
@@ -20,8 +22,8 @@ vk21HM/aufgabe1
     - `rm`
     - `nano`
     - `mv`
-
-- [ ] In dem Verzeichnis `vk21HM/aufgabe1` befinden sich verschiedene Unterverzeichnisse (siehe Struktur oben). Einige davon sind leer und können ignoriert werden. Verwende den Befehl `cd` um dich in die unterschiedlichen Verzeichnisse zu bewegen und das Verzeichnis zu finden, welches folgende Unterverzeichnisse besitzt: `erstellen`,  `lesen`, `schreiben`
+- [ ] In dem Verzeichnis `vk21HM/aufgabe1` befinden sich verschiedene Unterverzeichnisse (siehe Struktur oben). Einige davon sind leer und können ignoriert werden. Verwende den Befehl `cd` um dich in dieses Verzeichnis zu bewegen. Mithilfe von `pwd` kannst du dir den absoluten Pfad des Verzeichnisses anzeigen lassen, in dem du dich aktuell befindest. Dieser sollte für diese Aufgabe ungefähr so aussehen `/home/jupyter-<name>/vk21HM/aufgabe1`. Desweiteren kannst du mithilfe von `ls`  die Namen alle Ordner und Dateien des aktuellen Verzeichnisses anzeigen lassen.
+- [ ] Finde das Verzeichnis welches folgendene Unterverzeichnisse besitzt: `erstellen`,  `lesen`, `schreiben`
     - [ ] Wechsle in das Verzeichnis `lesen`: Nutze einen der oben erwähnten Befehle um den Inhalt der einzigen Datei im Verzeichnis auszulesen.
     - [ ] Wechsle in das Verzeichnis `erstellen`: Nutze einen der oben erwähnten Befehle um in dem Verzeichnis eine neue (leere) Datei zu erstellen.
     - [ ] Wechsle in das Verzeichnis `schreiben`: Nutze einen der oben erwähnten Befehle um den Inhalt der einzigen Datei im Verzeichnis beliebig zu ändern.
