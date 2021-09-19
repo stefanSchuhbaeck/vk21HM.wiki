@@ -1,5 +1,3 @@
-# Übung 3
-
 In der Datei `rad20210815min.csv` befinden sich Messdaten von Fahrrad-Zählstellen. 
 Es werden im 15 Minuten Takt die Anzahl der FahrradfahrerInnen gezählt, die über eine
 definierte Messlinie fahren. Es wird getrennt pro Richtung gezählt sowie die gesamt Zahl.  
