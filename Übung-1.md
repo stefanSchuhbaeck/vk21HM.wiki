@@ -1,4 +1,3 @@
-# Übung 1
 Folgende Übung soll dir dabei helfen dich mit den wichtigsten Befehlen vertraut zu machen mit denen du dich z.b. zwischen verschiedenen Verzeichnissen bewegen kannst oder auch Dateien und Ordner erstellen, verschieben/kopieren und löschen kannst.
 
 ### Struktur
