@@ -29,10 +29,10 @@ In der vorherigen Aufgabe bist du ein Verzeichnis gewechselt, welches vier Ordne
 - [ ] Wechsle in das Verzeichnis `lesen`: Nutze einen der oben erwähnten Befehle um den Inhalt der einzigen Datei im Verzeichnis auszulesen.
 - [ ] Wechsle in das Verzeichnis `erstellen`: Nutze einen der oben erwähnten Befehle um in dem Verzeichnis eine neue (leere) Datei zu erstellen.
 - [ ] Wechsle in das Verzeichnis `schreiben`: Nutze einen der oben erwähnten Befehle um den Inhalt der einzigen Datei im Verzeichnis beliebig zu ändern.
-- [ ] Wechsle in das Verzeichnis `löschen`: Nutze einen der oben erwähnten Befehle um die einzige Datei im Verzeichnis zu löschen. VORSICHT: Überprüfe das du den richtigen Pfad zu der Datei angegeben hast und nicht ausversehen eine andere löscht.
+- [ ] Wechsle in das Verzeichnis `loeschen`: Nutze einen der oben erwähnten Befehle um die einzige Datei im Verzeichnis zu löschen. VORSICHT: Überprüfe das du den richtigen Pfad zu der Datei angegeben hast und nicht ausversehen eine andere löscht.
 
 ### Übung 3
-Verwende einen der in Übung 1 beschriebenen Befehle um die vier Verzeichnisse der vorherigen Übung (`lesen`,  `erstellen`, `schreiben`, `löschen`) gleichmäßig in die Ordner des Überverzeichnisses aufzuteilen (Hinweis: Dafür wird derselbe Befehl mit unterschiedlichen Argumenten mehrmals aufgerufen). Die Struktur des Verzeichnisses könnte dann beispielsweise so aussehen: 
+Verwende einen der in Übung 1 beschriebenen Befehle um die vier Verzeichnisse der vorherigen Übung (`lesen`,  `erstellen`, `schreiben`, `loeschen`) gleichmäßig in die Ordner des Überverzeichnisses aufzuteilen (Hinweis: Dafür wird derselbe Befehl mit unterschiedlichen Argumenten mehrmals aufgerufen). Die Struktur des Verzeichnisses könnte dann beispielsweise so aussehen: 
 ```
 vk21HM/aufgabe1
 ├── ordner1
