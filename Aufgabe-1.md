@@ -25,7 +25,7 @@ Mach dich mit den folgenden Befehlen vertraut. Nutze dafür den dir bereits beka
 In dem Verzeichnis `vk21HM/aufgabe1` befinden sich verschiedene Unterverzeichnisse (siehe Struktur oben). Einige davon sind leer und können ignoriert werden. Verwende den Befehl `cd` um dich in dieses Verzeichnis zu bewegen. Mithilfe von `pwd` kannst du dir den absoluten Pfad des Verzeichnisses anzeigen lassen, in dem du dich aktuell befindest. Dieser sollte für alle kommenden Übungen folgendermaßen aussehen `/home/jupyter-<name>/vk21HM/aufgabe1`. Desweiteren kannst du mithilfe von `ls` die Namen alle Ordner und Dateien des aktuellen Verzeichnisses anzeigen lassen.
 
 ### Übung 2
-In der vorherigen Aufgabe bist du ein Verzeichnis gewechselt, welches vier Ordner binhaltet. Bewege dich in die einzelnen Verzeichnisse hinein und finde das Verzeichnis mit den folgenden Ordnern: `erstellen`,  `lesen`, `schreiben`.
+In der vorherigen Aufgabe bist du ein Verzeichnis gewechselt, welches vier Ordner beinhaltet. Bewege dich in die einzelnen Verzeichnisse hinein und finde das Verzeichnis mit den folgenden Ordnern: `erstellen`,  `lesen`, `schreiben`.
 - [ ] Wechsle in das Verzeichnis `lesen`: Nutze einen der oben erwähnten Befehle um den Inhalt der einzigen Datei im Verzeichnis auszulesen.
 - [ ] Wechsle in das Verzeichnis `erstellen`: Nutze einen der oben erwähnten Befehle um in dem Verzeichnis eine neue (leere) Datei zu erstellen.
 - [ ] Wechsle in das Verzeichnis `schreiben`: Nutze einen der oben erwähnten Befehle um den Inhalt der einzigen Datei im Verzeichnis beliebig zu ändern.
