@@ -12,7 +12,7 @@ vk21HM/aufgabe1
 ```
 
 ### Übung 1
-Mach dich mit den folgenden Befehlen vertraut. Nutze dafür den dir bereits bekannten Befehl `man` um die Man-Pages jedes einzelnen Befehls aufzurufen (z.b. `man ls`). Dabei reicht es sich vorerst nur die Beschreibungen der einzelnen Befehle einmal durchzulesen, um zu wissen wie und für was diese verwendet werden.
+Mach dich mit den folgenden Befehlen vertraut. Nutze dafür den dir bereits bekannten Befehl `man` um die Man-Pages jedes einzelnen Befehls aufzurufen (z.b. `man ls`). Dabei reicht es sich vorerst nur die Beschreibungen der einzelnen Befehle einmal durchzulesen, um zu wissen wie und für was diese verwendet werden. Hinweis: Drücke `q` um die man page zu verlassen.
 - [ ] `pwd`
 - [ ] `ls`
 - [ ] `cd` - Hinweis: Dieser Befehl ist ein shell-builtin und hat deswegen keine Man-Page. Probiere ihn deshalb am Besten einfach mal aus.
